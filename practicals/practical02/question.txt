@@ -1,0 +1,1 @@
+Experiment 2: Implement the commands used for creating and manipulating files: cat, cp, mv, rm, ls and its options, touch and its options, which, whereis and whatis.

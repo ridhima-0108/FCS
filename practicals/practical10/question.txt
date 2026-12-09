@@ -1,0 +1,1 @@
+Program 10: Study cloud computing concepts, service models (IaaS, PaaS and SaaS) and deployment models.

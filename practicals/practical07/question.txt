@@ -1,0 +1,1 @@
+Program 7: Perform basic version control and Git operations in Linux, including repository creation, configuration, staging, committing, checking status and viewing commit history.
