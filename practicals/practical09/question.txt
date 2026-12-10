@@ -1,1 +1,0 @@
-Program 9: Create and manage a GitHub repository and synchronize it with a local repository using basic Git commands.

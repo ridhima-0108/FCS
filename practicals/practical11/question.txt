@@ -1,1 +1,0 @@
-Program 11: Create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.

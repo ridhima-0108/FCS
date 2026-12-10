@@ -1,1 +1,0 @@
-Program 6: Study Linux memory management and memory allocation. Use free and vmstat commands and demonstrate memory allocation using malloc() and sbrk().

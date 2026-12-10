@@ -1,1 +1,0 @@
-Program 13: Analyze computer system performance using Linux monitoring commands: top, htop, vmstat, iostat and free. Monitor CPU utilization, memory usage, disk activity and running processes.

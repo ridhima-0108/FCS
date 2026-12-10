@@ -1,1 +1,0 @@
-Program 8: Perform Linux command-line operations for file management and directory navigation, file viewing and obtaining command help through the terminal.
